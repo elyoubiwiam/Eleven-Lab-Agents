@@ -2,7 +2,7 @@
 
 **Related project:** Uniform, my CV formatting tool for recruitment agencies. Live app: https://uniform-cv.lovable.app. Code: https://github.com/elyoubiwiam/uniform-cv.
 
-Uni is an AI support agent for Uniform, my CV formatting tool for recruitment agencies. It answers product questions, helps with file problems, explains styles and anonymisation, and can look up an agency account and update its cover page and footer details. It follows the same design as my first demo agent: verify first, answer only from a knowledge base and tool results, and hand over to a human when it should.
+Uni is an AI support agent for Uniform, my CV formatting tool for recruitment agencies. It answers product questions, helps with file problems, explains styles and anonymisation, and can look up an agency account and update its cover page and footer details. The design is: verify first, answer only from a knowledge base and tool results, and hand over to a human when it should.
 
 ## What is real and what is simulated
 
