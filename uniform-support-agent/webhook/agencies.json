@@ -1,0 +1,50 @@
+{
+  "UF-1001": {
+    "agency_name": "Test Recruitment Ltd",
+    "email": "ops@testrecruitment.example.com",
+    "phone": "07700 900111",
+    "plan": "Free",
+    "cvs_formatted_this_month": 184,
+    "default_style": "Classic",
+    "anonymise_by_default": false,
+    "hide_contact_details_by_default": false,
+    "consultant_name": "Alex Sample",
+    "consultant_job_title": "Senior Consultant",
+    "contact_phone": "07700 900111",
+    "contact_email": "alex@testrecruitment.example.com",
+    "website": "https://testrecruitment.example.com",
+    "footer_note": "Confidential"
+  },
+  "UF-1002": {
+    "agency_name": "Sample Talent Partners",
+    "email": "hello@sampletalent.example.com",
+    "phone": "07700 900222",
+    "plan": "Free",
+    "cvs_formatted_this_month": 12,
+    "default_style": "Modern",
+    "anonymise_by_default": true,
+    "hide_contact_details_by_default": true,
+    "consultant_name": "",
+    "consultant_job_title": "",
+    "contact_phone": "",
+    "contact_email": "",
+    "website": "",
+    "footer_note": ""
+  },
+  "UF-1003": {
+    "agency_name": "Demo Staffing Group",
+    "email": "support@demostaffing.example.com",
+    "phone": "07700 900333",
+    "plan": "Free",
+    "cvs_formatted_this_month": 560,
+    "default_style": "Executive",
+    "anonymise_by_default": false,
+    "hide_contact_details_by_default": true,
+    "consultant_name": "Sam Demo",
+    "consultant_job_title": "Resourcing Manager",
+    "contact_phone": "07700 900333",
+    "contact_email": "sam@demostaffing.example.com",
+    "website": "https://demostaffing.example.com",
+    "footer_note": "Prepared by Demo Staffing Group"
+  }
+}
